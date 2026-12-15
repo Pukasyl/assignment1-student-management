@@ -66,7 +66,7 @@ This project is a small console application written in Java that models a univer
 ```bash
 git clone https://github.com/Pukasyl/assignment1-student-management.git
 cd assignment1-student-management/src
-javac \*.java
+javac *.java
 java Main
 ```
 
@@ -76,10 +76,7 @@ Requires JDK 11 or newer (`java -version`, `javac -version`).
 
 Program output:
 
-!\[Program output](docs/screenshots/output.png)
-
-> Replace the image above with your own screenshot of the terminal after running `java Main`.
-> A text copy of the expected output is in [`docs/output.txt`](docs/output.txt).
+![Program output](docs/screenshots/output.png)
 
 ## E. Reflection
 
