@@ -1,0 +1,31 @@
+=== Students right after creation ===
+Student{name='Aigerim Nurlanova', id='S1001', major='Computer Science', gpa=0.00, credits=0, honors=false}
+Student{name='Daniyar Sarsen', id='S1002', major='Software Engineering', gpa=0.00, credits=0, honors=false}
+
+=== Students after updates ===
+Student{name='Aigerim Nurlanova', id='S1001', major='Computer Science', gpa=3.80, credits=60, honors=true}
+Student{name='Daniyar Sarsen', id='S1002', major='Software Engineering', gpa=3.20, credits=45, honors=false}
+Student{name='Madina Omarova', id='S1003', major='Data Science', gpa=3.50, credits=75, honors=true}
+Student{name='Timur Akhmetov', id='S1004', major='Cybersecurity', gpa=2.90, credits=42, honors=false}
+Student{name='Aruzhan Bekova', id='S1005', major='Computer Science', gpa=3.95, credits=90, honors=true}
+
+=== Error handling demo ===
+Caught: GPA must be between 0.0 and 4.0, got: 5.0
+Caught: Credits to add must be positive, got: -10
+Error: index 7 is out of range [0, 3].
+Error: slot 3 is already occupied by Timur Akhmetov.
+
+=== Course summary ===
+Course{name='Object-Oriented Programming', instructor='Dr. Kassymov', enrolled=4/4, averageGPA=3.35}
+  - Aigerim Nurlanova
+  - Daniyar Sarsen
+  - Madina Omarova
+  - Timur Akhmetov
+
+Highest-credit student in course: Madina Omarova (75 credits)
+Course average GPA: 3.35
+
+=== Student array processing ===
+Top student (highest GPA): Aruzhan Bekova (GPA 3.95)
+Number of honors students: 3
+Total credits earned: 312
