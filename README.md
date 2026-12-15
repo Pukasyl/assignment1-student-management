@@ -16,13 +16,13 @@ This project is a small console application written in Java that models a univer
 
 **How learned topics are integrated**
 
-* **Data types and variables:** `String`, `int`, `double`, `boolean`, constants (`HONORS\_THRESHOLD`, `MAX\_GPA`).
+* **Data types and variables:** `String`, `int`, `double`, `boolean`, constants (`HONORS_THRESHOLD`, `MAX_GPA`).
 * **Conditions:** validation in setters, `isHonors()`, index checks in `addStudent`.
 * **Loops:** `for`/for-each loops to compute averages, maximums, counts and sums.
-* **Arrays:** `Student\[]` inside `Course` and in `Main` for the Part 2 tasks.
+* **Arrays:** `Student[]` inside `Course` and in `Main` for the Part 2 tasks.
 * **Classes and objects:** constructors, instance methods, `toString()`.
 * **Encapsulation and data hiding:** all fields are `private`; access only via getters/setters with validation.
-* **Composition:** a `Course` *has* a `Student\[]`.
+* **Composition:** a `Course` *has* a `Student[]`.
 
 ## B. Class Descriptions
 
@@ -42,9 +42,9 @@ This project is a small console application written in Java that models a univer
 
 ### Course
 
-**Private fields:** `courseName`, `instructor`, `students\[]`.
+**Private fields:** `courseName`, `instructor`, `students[]`.
 
-**Constructor:** `Course(String courseName, String instructor, int size)` — creates an empty `Student\[size]`.
+**Constructor:** `Course(String courseName, String instructor, int size)` — creates an empty `Student[size]`.
 
 **Methods**
 
@@ -55,11 +55,11 @@ This project is a small console application written in Java that models a univer
 
 **Composition:** `Course` holds an array of `Student` objects. Students are created independently and *added to* the course, and the course uses their public API (`getGpa()`, `getCredits()`) instead of touching their private fields.
 
-### Main (Part 2 static methods)
+### Main
 
-* `static Student getTopStudent(Student\[] arr)` — student with the highest GPA.
-* `static int countHonors(Student\[] arr)` — number of honors students.
-* `static int totalCredits(Student\[] arr)` — sum of all credits.
+* `static Student getTopStudent(Student[] arr)` — student with the highest GPA.
+* `static int countHonors(Student[] arr)` — number of honors students.
+* `static int totalCredits(Student[] arr)` — sum of all credits.
 
 ## C. Instructions to Compile and Run
 
@@ -79,7 +79,7 @@ Program output:
 !\[Program output](docs/screenshots/output.png)
 
 > Replace the image above with your own screenshot of the terminal after running `java Main`.
-> A text copy of the expected output is in \[`docs/output.txt`](docs/output.txt).
+> A text copy of the expected output is in [`docs/output.txt`](docs/output.txt).
 
 ## E. Reflection
 
